@@ -1,0 +1,6 @@
+#playbook.yml 
+- hosts: web2
+  become: yes
+  roles:
+   - nginx_role 
+   
